@@ -67,7 +67,7 @@ Einstieg: [docs/overview.md](docs/overview.md) und [docs/architecture.md](docs/a
 
 ## Credits
 
-Die Zonennamen sind von WoW Classic inspiriert. World of Warcraft ist eine Marke von Blizzard Entertainment; dies ist ein Fan-Projekt ohne Verbindung zu Blizzard. Es werden keine Blizzard-Logos, -Modelle oder -Grafiken verwendet. Schriften kommen von Google Fonts (SIL Open Font License).
+Die Zonennamen sind von WoW Classic inspiriert. World of Warcraft ist eine Marke von Blizzard Entertainment; dies ist ein Fan-Projekt ohne Verbindung zu Blizzard. Es werden keine Blizzard-Logos, -Modelle oder -Grafiken verwendet. Die Schriften (Cinzel, Oswald, UnifrakturCook, Barlow, Barlow Condensed, Anton) liegen selbst gehostet in `src/assets/fonts/` unter der SIL Open Font License; der Lizenztext liegt je Familie daneben (`OFL.txt`).
 
 ## Lizenz
 

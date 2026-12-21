@@ -1,5 +1,9 @@
 # Build-Log
 
+## 2026-12-21 — docs(readme): Schriften selbst gehostet statt Google Fonts
+**Was:** README EN/DE sagten noch „Fonts are loaded from Google Fonts“; seit dem Font-Commit stimmt das nicht mehr, jetzt steht dort der lokale Ordner und die OFL je Familie.
+**Nicht gebaut:** keine weiteren README-Änderungen.
+
 ## 2026-12-21 — feat(fonts): Schriften selbst hosten statt Google Fonts
 **Was:** Beim Laden geht kein Request mehr an fonts.googleapis.com: Cinzel, Oswald, UnifrakturCook, Barlow, Barlow Condensed und Anton liegen als woff2 (aus @fontsource 5.3.1, Subsets latin + latin-ext, nur die bisher geladenen Schnitte) mit `OFL.txt` je Familie in `src/assets/fonts/`, eingebunden über `fonts.css`. Der Single-File-Build inlinet sie, `dist/index.html` wächst von 2.047 auf 2.833 kB (gzip 613 → 1.201 kB).
 **Nicht gebaut:** die Referenz-Mockups in `docs/ref/*.html` laden weiter von Google (nicht Teil des Spiels); keine Reduktion auf tatsächlich genutzte Schnitte, kein Verzicht auf latin-ext (nur für „Ensō“ nötig).

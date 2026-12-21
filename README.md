@@ -67,7 +67,7 @@ Start with [docs/overview.md](docs/overview.md) and [docs/architecture.md](docs/
 
 ## Credits
 
-Zone names are inspired by WoW Classic. World of Warcraft is a trademark of Blizzard Entertainment; this is a fan project and is not affiliated with or endorsed by Blizzard. No Blizzard logos, models or art are used. Fonts are loaded from Google Fonts (SIL Open Font License).
+Zone names are inspired by WoW Classic. World of Warcraft is a trademark of Blizzard Entertainment; this is a fan project and is not affiliated with or endorsed by Blizzard. No Blizzard logos, models or art are used. Fonts (Cinzel, Oswald, UnifrakturCook, Barlow, Barlow Condensed, Anton) are self-hosted in `src/assets/fonts/` under the SIL Open Font License; the license text is next to each family (`OFL.txt`).
 
 ## License
 
